@@ -941,3 +941,14 @@ import BC4lean.TrivialAnalyticCalibration
 import BC4lean.UnitPointCutoff
 import BC4lean.UnitScalarDescent
 import BC4lean.UnitAssemblyEquivalence
+import BC4lean.SL3ZEndpointTransport
+import BC4lean.SL3ZEndpointFinite
+import BC4lean.SL3ZEndpointScalarNorm
+import BC4lean.SL3ZEndpointSubgroupRegular
+import BC4lean.SL3ZEndpointEntryNorm
+import BC4lean.SL3ZPositiveKernel
+import BC4lean.SL3ZMatrixWeight
+import BC4lean.SL3ZReducedMatrixNorm
+import BC4lean.SL3ZUnconditionalRingNorm
+import BC4lean.SL3ZUnconditionalCompletion
+import BC4lean.SL3ZUnconditionalInjective
